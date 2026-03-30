@@ -7,7 +7,7 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:53715553242:android:1eaef0dd4466538ac48ee3",
+        "mobilesdk_app_id": "ID",
         "android_client_info": {
           "package_name": "com.example.oknew"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBzcpsTFsEwzVa7H7oVuwvvmonPnK7wIlU"
+          "current_key": "API KEY"
         }
       ],
       "services": {
